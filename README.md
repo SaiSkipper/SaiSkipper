@@ -13,6 +13,8 @@ Computer Science student in Madaba, Jordan. I turn slow, repetitive office work 
 
 | Project | What it does |
 |---|---|
+| [Invoice Reader](https://github.com/SaiSkipper/invoice-reader) · [live app](https://invoice-reader-cewxyizopdaunqdfjro7hz.streamlit.app) | Reads Arabic and English invoices and receipts, from PDFs or phone photos, into one Excel sheet, and flags the totals that don't add up. |
+| [MailDesk](https://github.com/SaiSkipper/maildesk) | Desktop app that sends one e-mail to a whole contact list as personal copies, with saved templates, Excel imports and a send history. |
 | [Invoice Generator](https://github.com/SaiSkipper/invoice-generator) | Creates every customer's invoice in Word and PDF from one Excel order list and e-mails it, with a preview step so nothing is sent by mistake. |
 | [Sales Report](https://github.com/SaiSkipper/sales-report) | Turns raw sales data from Excel, CSV or Google Sheets into a formatted report with totals and charts, and flags the rows with mistakes. |
 | [Rowify](https://github.com/SaiSkipper/rowify) | Reads notes and documents in Arabic or English and fills a clean table of each person's details, ready for Excel or PDF. |
